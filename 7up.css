@@ -1,0 +1,175 @@
+
+
+* {
+    margin: 0;
+    border: border-box;
+    color: white;
+     font-family: 'korolev'
+
+}
+
+.navbar {
+    position: fixed;
+    height: 122px;
+    width: 100%;
+    background-color: rgb(0,210,198);
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+    z-index: 10;
+    border-bottom: 2px solid white;
+
+}
+.logo {
+    height: 70px;
+    width: 80px;
+}
+.nav-logo {
+    width: 58%;
+} 
+.nav-ops {
+    
+    height: 54px;
+    width: 22%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 22px;
+
+}
+.nav-ops:hover {
+
+    cursor: pointer;
+}
+.nav-ops p {
+    font-family: 'Korolev';
+}
+
+.nav-social {
+    height: 54px;
+    width: 15%;
+    display: flex;
+    justify-content: center;
+    float: left;
+    gap: 5px;
+}
+.social-img {
+    height: 30px;
+    width: 30px;
+    padding-top: 10px;
+    cursor: pointer;
+}
+
+
+
+div i {
+    size: 40%;
+}
+.slide-1 {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url(images/tropical-header.png);
+    background-size: contain;
+    top: 118px;
+}
+.banner {
+    margin-left: 110px;
+    padding-top: 250px;
+    font-size: 25px;
+    align-items: center;
+}
+.btn-banner {
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 20px;
+    width: 192px;
+    height: 44px;
+    font-size: 18px;
+    margin-top: 10px;
+
+  
+}
+.btn-banner:hover {
+    cursor: pointer;
+}
+
+.slide-2 {
+    background-image: url(images/image2.png);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background-size: contain;
+    
+}
+
+.banner-2 {
+    background-color: rgba(10,91,42,0.8);
+   
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 96px;
+    background-color: te;
+    height: 25%;
+    width: 44%;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.recipie {
+    padding-left: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.para-1 {
+font-size: 19px;
+}
+.slide-3 {
+    background-image: url(images/image1.png);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background-size: contain;
+    
+}
+
+.footer {
+    height: 126px;
+    width: 100%;
+    background-color: rgb(62,62,62);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    height: 50px;
+    
+
+}
+
+.links a {
+    text-decoration: none;
+}
+.links a:hover {
+    text-decoration: underline;
+
+}
+.footer-para {
+    height: 50px;
+    width: 50%;
+    height: 50px;
+}
